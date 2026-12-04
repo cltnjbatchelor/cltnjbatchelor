@@ -20,8 +20,6 @@
     hidden
 >
     ↑
-</button><button>
-
 </button>
 
 <?php wp_footer(); ?>
