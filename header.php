@@ -23,7 +23,21 @@
         CLTNJBATCHELOR
     </a>
 
+    <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-controls="site-navigation"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+        hidden
+    >
+
+        <span aria-hidden="true">☰</span>
+    </button>
+
     <nav class="site-navigation"
+         id="site-navigation"
          aria-label="Main navigation">
 
         <ul>

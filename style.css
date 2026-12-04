@@ -410,3 +410,61 @@ body.admin-bar .site-header {
     }
 
 }
+
+/* =================================
+   10. INTERACTIVE MOBILE NAVIGATION
+================================= */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .js-enabled .menu-toggle:not([hidden]) {
+        display: block;
+    }
+
+    .site-navigation {
+        width: 100%;
+    }
+
+    .js-enabled .site-navigation {
+        display: none;
+    }
+
+    .js-enabled .site-navigation.is-open {
+        display: block;
+    }
+
+    .site-navigation ul {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: left;
+        padding-top: 15px;
+    }
+
+    .site-navigation a {
+        display: block;
+        padding: 10px;
+    }
+    
+}
