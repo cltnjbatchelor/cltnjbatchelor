@@ -297,3 +297,44 @@ body.admin-bar .site-header {
     border-color: var(--card-accent);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
+
+/* =================================
+   7. BLOG AND CONTACT
+================================= */
+
+.blog-section,
+.contact-section {
+    text-align: center;
+}
+
+.blog-section {
+    border-top: 1px solid var(--border);
+}
+
+.contact-section {
+    border-top: 1px solid var(--border);
+}
+
+.blog-section p,
+.contact-section p {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 1.1rem;
+}
+
+/* =================================
+   8. FOOTER
+================================= */
+
+.site-footer {
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+
+    padding: 35px 24px;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
