@@ -66,3 +66,38 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+// Back-to-top button
+
+const backToTop = document.getElementById("back-to-top");
+
+if (backToTop) {
+
+    function updateBackToTop() {
+
+        backToTop.hidden = window.scrollY <= 300;
+
+    }
+
+    window.addEventListener(
+        "scroll",
+        updateBackToTop,
+        { passive: true }
+    );
+
+    updateBackToTop();
+
+    backToTop.addEventListener("click", function () {
+
+        const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        window.scrollTo({
+            top: 0,
+            behavior: reduceMotion ? "instant" : "smooth"
+        });
+
+    });
+
+}
