@@ -4,7 +4,11 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        
+
+        <p id="visitor-greeting" class="visitor-greeting">
+            Welcome to my website!
+        </p>
+
         <h1>CLTNJBATCHELOR</h1>
 
         <h2>Building My Future, One Project at a time.</h2>
@@ -75,7 +79,7 @@
 
                 <p>
                     An AI-assisted cryptocurrency
-                    trading system focused on 
+                    trading system focused on
                     automation and risk management.
                 </p>
 

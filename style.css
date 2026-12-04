@@ -512,3 +512,14 @@ body.admin-bar .site-header {
     outline: 2px solid var(--text-primary);
     outline-offset: 4px;
 }
+
+/* =================================
+   12. VISITOR GREETING
+================================= */
+
+.hero .visitor-greeting {
+    color: var(--primary-hover);
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
