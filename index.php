@@ -1,30 +1,30 @@
-<!DOCTYPE html>
-<html <?php language_attributes(); ?>>
-    <head>
-        <meta charset="<?php bloginfo('charset'); ?>">
-        <meta name="viewport"
-              content="width=device-width, initial-scale=1">
+<?php get_header(); ?>
 
-        <title><?php bloginfo('name'); ?></title>
+<main id="main-content">
 
-        <link rel="stylesheet"
-              href="<?php echo esc_url(get_stylesheet_uri()); ?>">
+    <?php if (have_posts()) : ?>
 
-        <?php wp_head(); ?>
-    </head>
+        <?php while (have_posts()) : the_post(); ?>
 
-    <body <?php body_class(); ?>>
-        <?php wp_body_open(); ?>
+            <article <?php post_class(); ?>>
 
-        <main class="hero">
-            <h1>CLTNJBATCHELOR</h1>
+                <h2>
+                    <a href="<?php the_permalink(); ?>"></a>
+                    <?php the_title(); ?>
+                </h2>
 
-            <p>Faith. Technology. Growth. Purpose.</p>
+                <?php the_content(); ?>
 
-            <p>Building my futurue, one project at a time.</p>
-        </main>
+            </article>
 
-        <?php wp_footer(); ?>
-        
-    </body>
-</html>
+        <?php endwhile; ?>
+
+    <?php else : ?>
+
+        <p>No content found.</p>
+
+    <?php endif; ?>
+
+</main>
+
+<?php get_footer(); ?>
