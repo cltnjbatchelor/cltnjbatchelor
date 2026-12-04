@@ -60,3 +60,25 @@ CSS Fundamentals and Website Styling
 ### Next Lesson
 
 JavaScript Fundamentals and Website Interactivity
+
+## Lesson 4: JavaScript Fundamentals
+
+### Completed Features
+
+- JavaScript fundamentals
+- WordPress asset enqueue system
+- Organized JavaScript directory
+- DOM manipulation
+- Event listeners
+- Accessible mobile navigation
+- Keyboard Escape support
+- Dynamic accessibility attributes
+- Back-to-top button
+- Time-based visitor greeting
+- Reduced motion support
+- JavaScript debugging
+- Desktop and mobile testing
+
+### Next Lesson
+
+PHP Fundamentals and WordPress Theme Development
