@@ -559,3 +559,70 @@ body.admin-bar .site-header {
 .project-card.project-card--red {
     border-top-color: var(--red);
 }
+
+/* =================================
+   14. DYNAMIC BLOG POSTS
+================================= */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.blog-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    overflow: hidden;
+}
+
+.blog-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.post-date {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.blog-card h3 {
+    margin: 12px 0;
+}
+
+.blog-card h3 a {
+    color: var(--text-primary);
+}
+
+.blog-card h3 a:hover {
+    color: var(--primary);
+}
+
+.read-more {
+    display: inline-block;
+    color: var(--primary);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 1024px) {
+
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

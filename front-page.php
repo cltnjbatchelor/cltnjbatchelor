@@ -83,7 +83,42 @@
             technology, faith and personal development.
         </p>
 
-        <p>Articles coming soon.</p>
+        <?php
+
+        $latest_posts = new WP_Query(
+            array(
+                'post_type' => 'post',
+                'post_status' => 'publish',
+                'posts_per_page' => 3,
+                'ignore_sticky_posts' => true,
+                'no_found_rows' => true
+            )
+        );
+
+        ?>
+
+        <?php  if ($latest_posts->have_posts()) : ?>
+
+            <div class="blog-grid">
+
+                <?php 
+                
+                while ($latest_posts->have_posts()) :
+
+                    $latest_posts->the_post();
+
+                    get_template_part(
+                        'template-parts/post-card'
+                    );
+
+                endwhile;
+
+                ?>
+            </div>
+
+        <?php endif; ?>
+
+        <?php wp_reset_postdata(); ?>
 
     </section>
 
