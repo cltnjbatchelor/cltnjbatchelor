@@ -1,0 +1,32 @@
+/*
+Theme Name: CLTNJBATCHELOR
+Author: Clayton Batchelor
+Description: Personal portfolio and project website.
+Version: 1.0.0
+Text Domain: cltnjbatchelor
+*/
+
+body {
+    margin: 0;
+    background-color: #0b0f19;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    color: #22c55e;
+    font-size: clamp(2rem, 6vh, 4rem);
+}
+
+p {
+    color: #94a4b8;
+}
