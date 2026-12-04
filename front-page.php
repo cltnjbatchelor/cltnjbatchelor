@@ -44,48 +44,32 @@
 
         <h2>My Projects</h2>
 
+        <p>
+            Explore the projects I am building as I continue
+            learning and developing new skills.
+        </p>
+
         <div class="project-grid">
 
-            <article class="project-card">
+            <?php
 
-                <h3>CLTNJBATCHELOR</h3>
+            $projects = cltnjbatchelor_get_projects();
 
-                <p>
-                    My personal portfolio and
-                    website development project.
-                </p>
+            foreach ($projects as $project) {
 
-                <p>Status: In Development</p>
+                get_template_part(
+                    'template-parts/project-card',
+                    null,
+                    array(
+                        'project' => $project
+                    )
+                );
+            }
 
-            </article>
+            ?>
 
-            <article class="project-card">
-
-                <h3>Sophie AI</h3>
-
-                <p>
-                    A centralized personal AI assistant
-                    designed to manage everyday tasks
-                    and connect my technology projects.
-                </p>
-
-                <p>Status: In Development</p>
-
-            </article>
-
-            <article class="project-card">
-
-                <h3>Crypto Trading Bot</h3>
-
-                <p>
-                    An AI-assisted cryptocurrency
-                    trading system focused on
-                    automation and risk management.
-                </p>
-
-                <p>Status: Planned</p>
-            </article>
         </div>
+        
     </section>
 
     <!-- Blog Section -->

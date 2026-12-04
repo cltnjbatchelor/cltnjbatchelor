@@ -7,7 +7,8 @@ if (!defined('ABSPATH')) {
 /**
  * Load theme assets.
  */
-function cltnjbatchelor_enqueue_assets() {
+function cltnjbatchelor_enqueue_assets()
+{
 
     wp_enqueue_style(
         'cltnjbatchelor-style',
@@ -28,7 +29,8 @@ function cltnjbatchelor_enqueue_assets() {
 /**
  * Configure WordPress theme features.
  */
-function cltnjbatchelor_theme_setup() {
+function cltnjbatchelor_theme_setup()
+{
 
     add_theme_support('title-tag');
 
@@ -49,6 +51,11 @@ function cltnjbatchelor_theme_setup() {
         )
     );
 }
+
+/**
+ * Load portfolio project data.
+ */
+require_once get_theme_file_path('/inc/projects.php');
 
 add_action(
     'wp_enqueue_scripts',
